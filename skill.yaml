@@ -1,0 +1,5 @@
+name: "vibe_coding_assistant"
+title: "Vibe Coding Assistant"
+description: "Turn a one-sentence idea into a small, working program with a clear scope, a 3 to 5 step plan, and a test checklist."
+category: "Work and knowledge"
+include_in_prompt: true
